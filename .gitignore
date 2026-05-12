@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+node_modules/
+.next/
+dist/
+build/
+*.log
+*.mp4
+*.wav
+*.mp3
+*.mov
+*.webm
+*.zip
+.DS_Store
+
